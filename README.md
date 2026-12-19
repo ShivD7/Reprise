@@ -37,3 +37,7 @@ Imagine that at tick 100 the other player's input is missing. Your client predic
 1. Finish the local simulation with dashes, collisions and scoring. Replay a recorded match twice and compare states after every tick.
 2. Save snapshots and track local, predicted and confirmed inputs. Test corrections under simulated delay and jitter.
 3. Connect two Canvas clients through a Go WebSocket relay. Compare rollback and input delay using the same recorded match and network conditions.
+
+## Learning guide
+
+Trace a two-player tick and learn how to check a corrected replay against an on-time match. See [AGENTS.md](AGENTS.md) for guided exercises and debugging tips.
